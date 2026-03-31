@@ -1,0 +1,2625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caris V | Premium Pharmacy & Beauty Supplements - Nigeria</title>
+    <meta name="description" content="Caris V premium pharmacy-grade supplements for reproductive health, glutathione, skincare, and overall wellness in Nigeria. Clean, effective formulations.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --pharmacy-green: #00897B;
+            --medical-blue: #1976D2;
+            --light-green: #E0F2F1;
+            --light-blue: #E3F2FD;
+            --accent-teal: #26A69A;
+            --text-dark: #263238;
+            --text-light: #546E7A;
+            --white: #ffffff;
+            --gray-bg: #F5F7FA;
+            --border-color: #E0E0E0;
+            --shadow: rgba(0, 137, 123, 0.1);
+            --shadow-heavy: rgba(0, 137, 123, 0.2);
+            --gradient-primary: linear-gradient(135deg, var(--pharmacy-green), var(--medical-blue));
+            --naija-green: #008753;
+            --naija-white: #FFFFFF;
+            --naira-color: #138808;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: var(--pharmacy-green);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 5rem 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background: var(--gradient-primary);
+            color: var(--white);
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 4px 12px var(--shadow);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px var(--shadow-heavy);
+        }
+
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--pharmacy-green);
+            color: var(--pharmacy-green);
+        }
+
+        .btn-outline:hover {
+            background: var(--pharmacy-green);
+            color: var(--white);
+        }
+
+        /* Naira Symbol Styling */
+        .naira-symbol {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var(--naira-color);
+        }
+
+        .price {
+            font-weight: 700;
+            color: var(--medical-blue);
+            font-size: 1.3rem;
+        }
+
+        .price .naira-symbol {
+            font-size: 1.2rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: all 0.4s ease;
+            background:transparent;
+        }
+
+        nav.scrolled {
+            background: var(--gradient-primary);
+            padding: 15px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+
+        .logo img {
+           width: 50px;
+           height: 50px;
+           background: #fff;
+           border-radius: 50%;
+           box-shadow: 0 0 15px #138808;
+
+        }
+
+        .nigeria-flag {
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            margin-left: 5px;
+        }
+
+        .flag-green, .flag-white {
+            width: 8px;
+            height: 12px;
+        }
+
+        .flag-green {
+            background-color: var(--naija-green);
+        }
+
+        .flag-white {
+            background-color: var(--naija-white);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--light-green);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--light-green);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .cart-btn {
+            position: relative;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.3rem;
+            cursor: pointer;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: var(--accent-teal);
+            color: var(--white);
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 137, 123, 0.9), rgba(25, 118, 210, 0.8)), url("image/Get Glowing Skin with These Ultimate SkinGoals Tips.jpeg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 1s forwards 0.3s;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Nigeria Badge */
+        .nigeria-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 16px;
+            border-radius: 30px;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        /* Features Section */
+        .features {
+            background-color: var(--light-green);
+        }
+
+        .features-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2.5rem 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 10px 30px var(--shadow);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .feature-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--pharmacy-green);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Shop Section */
+        .shop {
+            background-color: var(--light-blue);
+        }
+
+        .shop-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .shop-header p {
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+
+        .shop-filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            background: var(--white);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .filter-btn.active {
+            background: var(--pharmacy-green);
+            color: var(--white);
+            border-color: var(--pharmacy-green);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px var(--shadow);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .product-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px var(--shadow-heavy);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--medical-blue);
+            color: var(--white);
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .product-img {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-category {
+            color: var(--pharmacy-green);
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .product-name {
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: var(--text-dark);
+            font-size: 1.1rem;
+        }
+
+        .product-description {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            flex-grow: 1;
+        }
+
+        .product-price {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--medical-blue);
+            margin-bottom: 1rem;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .add-to-cart {
+            flex-grow: 1;
+            background-color: var(--pharmacy-green);
+            color: var(--white);
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        .add-to-cart:hover {
+            background-color: var(--medical-blue);
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 3rem;
+        }
+
+        .pagination-btn {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid var(--border-color);
+            background-color: var(--white);
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .pagination-btn:hover {
+            background-color: var(--pharmacy-green);
+            color: var(--white);
+            border-color: var(--pharmacy-green);
+        }
+
+        .pagination-btn.active {
+            background-color: var(--pharmacy-green);
+            color: var(--white);
+            border-color: var(--pharmacy-green);
+        }
+
+        .pagination-ellipsis {
+            padding: 0 10px;
+            color: var(--text-light);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background-color: var(--light-green);
+        }
+
+        .testimonials-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px var(--shadow);
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.5s ease;
+        }
+
+        .testimonial-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .testimonial-text::before {
+            content: '"';
+            font-size: 3rem;
+            color: var(--pharmacy-green);
+            opacity: 0.3;
+            position: absolute;
+            left: -10px;
+            top: -15px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--pharmacy-green);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .testimonial-author i {
+            color: var(--accent-teal);
+        }
+
+        .testimonial-location {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            display: block;
+            margin-top: 5px;
+        }
+
+        /* Contact Section */
+        .contact {
+            background-color: var(--light-blue);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        /* Payment Methods */
+        .payment-methods {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .payment-method {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .payment-method i {
+            color: var(--pharmacy-green);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gradient-primary);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links h4,
+        .footer-social h4 {
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--light-green);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .social-icon:hover {
+            background: var(--accent-teal);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Cart Modal */
+        .cart-modal {
+            position: fixed;
+            top: 0;
+            right: -400px;
+            width: 380px;
+            height: 100%;
+            background: var(--white);
+            box-shadow: -5px 0 20px rgba(0, 0, 0, 0.15);
+            z-index: 2000;
+            transition: right 0.4s ease;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+
+        .cart-modal.active {
+            right: 0;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+
+        .cart-items {
+            margin-bottom: 2rem;
+        }
+
+        .cart-item {
+            display: flex;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .cart-item-img {
+            width: 80px;
+            height: 80px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 6px;
+            margin-right: 15px;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            font-weight: 500;
+            margin-bottom: 5px;
+        }
+
+        .cart-item-category {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            margin-bottom: 5px;
+        }
+
+        .cart-item-price {
+            color: var(--medical-blue);
+            font-weight: 600;
+        }
+
+        .cart-item-remove {
+            background: none;
+            border: none;
+            color: var(--text-light);
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            padding-top: 1rem;
+            border-top: 2px solid var(--border-color);
+        }
+
+        /* Checkout Modal */
+        .checkout-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 3000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+        }
+
+        .checkout-modal.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .checkout-content {
+            background: var(--white);
+            width: 90%;
+            max-width: 600px;
+            border-radius: 10px;
+            padding: 2.5rem;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .bank-details {
+            background: var(--light-green);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            border-left: 4px solid var(--pharmacy-green);
+        }
+
+        .bank-details h4 {
+            margin-bottom: 1rem;
+            color: var(--pharmacy-green);
+        }
+
+        .bank-details p {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Floating Buttons */
+        .floating-btn {
+            position: fixed;
+            z-index: 100;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: var(--white);
+            bottom: 30px;
+            right: 30px;
+            font-size: 1.8rem;
+            text-decoration: none;
+        }
+
+        .back-to-top {
+            background: var(--gradient-primary);
+            color: var(--white);
+            bottom: 30px;
+            left: 30px;
+            font-size: 1.3rem;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Animations */
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: var(--gradient-primary);
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 0;
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.3s ease;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-links li {
+                margin: 1rem 0;
+            }
+            
+            .hamburger {
+                display: block;
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+            
+            .cart-modal {
+                width: 100%;
+                right: -100%;
+            }
+            
+            .floating-btn {
+                width: 50px;
+                height: 50px;
+            }
+            
+            .whatsapp-btn {
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                left: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            section {
+                padding: 3rem 0;
+            }
+            
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .pagination-btn {
+                width: 35px;
+                height: 35px;
+                font-size: 0.9rem;
+            }
+            
+            .nigeria-badge {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+               <img src="image\20260131_022444.png"/>
+                              <span class="nigeria-flag">
+                    <span class="flag-green"></span>
+                    <span class="flag-white"></span>
+                    <span class="flag-green"></span>
+                </span>
+            </a>
+            
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="cart-btn" id="cart-toggle">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="nigeria-badge">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Serving Nigeria • Naira (₦) Pricing
+                </div>
+                <h1>Premium Supplements For Health, Beauty & Total Wellness.</h1>
+                <p>Wholesale & retail supply of trusted vitamins, antioxidants, and wellness supplements for men and woman.</p>
+                <a href="#shop" class="btn">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2>Why Choose Caris V</h2>
+            <div class="features-container">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Scientifically Formulated</h3>
+                    <p>Our supplements are developed by pharmacologists and nutritionists for maximum efficacy and safety.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Wholesale & Retail</h3>
+                    <p>Are you interested in starting your own distribution</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3>Nationwide Delivery</h3>
+                    <p>Fast delivery across all 36 states in Nigeria via reliable courier services.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-naira-sign"></i>
+                    </div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Premium quality at competitive Naira prices. Bank transfers and local payments accepted.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <div class="container">
+            <div class="shop-header">
+                <h2>Premium Supplements</h2>
+                <p>Browse our pharmacy-grade supplements for reproductive health, glutathione therapy, skin radiance, and overall wellness. All prices in Nigerian Naira (₦).</p>
+                
+                <div class="payment-methods">
+                    <div class="payment-method">
+                        <i class="fas fa-university"></i>
+                        <span>Bank Transfer</span>
+                    </div>
+                    <div class="payment-method">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>USSD</span>
+                    </div>
+                    <div class="payment-method">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <span>Cash on Delivery (Asaba & Onitsha )</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="shop-filters">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="reproductive">Reproductive Health</button>
+                <button class="filter-btn" data-category="gummies">Gummies</button>
+                <button class="filter-btn" data-category="vitamins">Vitamins</button>
+                <button class="filter-btn" data-category="skin">Skin & Beauty</button>
+            </div>
+            
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here by JavaScript -->
+            </div>
+            
+            <div class="pagination" id="pagination">
+                <!-- Pagination buttons will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">After struggling with hormonal imbalances for years, Caris V's reproductive health supplements made a noticeable difference within just two months. My energy levels are back!</p>
+                    <p class="testimonial-author">
+                        <i class="fas fa-user-circle"></i> Sarah M.
+                        <span class="testimonial-location">Lagos, Nigeria</span>
+                    </p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">The glutathione supplements have transformed my skin. I've tried many products before, but nothing gave me this radiant glow. Delivery to Port Harcourt was fast!</p>
+                    <p class="testimonial-author">
+                        <i class="fas fa-user-circle"></i> Jessica T.
+                        <span class="testimonial-location">Port Harcourt, Nigeria</span>
+                    </p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">As a pharmacist myself, I'm very selective about supplements. Caris V meets pharmaceutical standards and delivers real results. The Naira pricing is transparent.</p>
+                    <p class="testimonial-author">
+                        <i class="fas fa-user-circle"></i> Dr. Maya R.
+                        <span class="testimonial-location">Abuja, Nigeria</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>+234 81 4592 7410</p>
+                            <p>Message us for product consultations</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>Caris001@gmail.com</p>
+                            <p>We respond within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>234 8145927410 (Elmanda Plaza,Asaba)</p>
+                            <p>234 91 6943 2494(Onitsha Market)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Business Hours</h3>
+                            <p>Monday - Friday: 8AM - 6PM</p>
+                            <p>Saturday: 10AM - 4PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Your City (e.g., Lagos, Abuja)" required>
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Caris V <span class="naira-symbol">₦</span></div>
+                    <p>Pharmacy-grade supplements for reproductive health, glutathione therapy, and radiant skin. Serving Nigeria with quality products at Naira prices.</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem;">
+                        <i class="fas fa-shield-alt"></i> NAFDAC Registered • 
+                        <i class="fas fa-truck"></i> Nationwide Delivery
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <div style="margin-top: 1.5rem;">
+                        <h4>Payment Methods</h4>
+                        <div style="display: flex; gap: 10px; margin-top: 10px;">
+                            <span style="background: white; color: var(--pharmacy-green); padding: 5px 10px; border-radius: 4px; font-size: 0.8rem;">Bank Transfer</span>
+                            <span style="background: white; color: var(--pharmacy-green); padding: 5px 10px; border-radius: 4px; font-size: 0.8rem;">USSD</span>
+                            <span style="background: white; color: var(--pharmacy-green); padding: 5px 10px; border-radius: 4px; font-size: 0.8rem;">Cash</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 CarisV Stores . Products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+                <p style="margin-top: 0.5rem;">Head Office:Elmanda Plaza infant Jesus Anwai, Asaba </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <button class="close-cart" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be added here by JavaScript -->
+        </div>
+        
+        <div class="cart-total">
+            <span>Total:</span>
+            <span id="cart-total-price"><span class="naira-symbol">₦</span>0.00</span>
+        </div>
+        
+        <button class="btn" id="checkout-btn" style="width: 100%;">Proceed to Checkout</button>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-content">
+            <h2>Complete Your Purchase</h2>
+            <p>Thank you for choosing Caris V! Please complete your purchase using the Nigerian bank transfer details below:</p>
+            
+            <div class="bank-details">
+                <h4>Nigeria Bank Transfer Details</h4>
+                <p><strong>Bank:</strong> Moniepoint</p>
+                <p><strong>Account Name:</strong> Carisvimaris cosmetics</p>
+                <p><strong>Account Number:</strong> 6606340196</p>
+                <p><strong>Amount to Pay:</strong> <span id="checkout-amount"><span class="naira-symbol">₦</span>0.00</span></p>
+                <p><strong>Alternative Banks:</strong> UBA (2054819269), Cecilia Chukwuma</p>
+            </div>
+            
+            <p><strong>Important:</strong> After making the payment, please confirm via WhatsApp (+234 81 4592 7410) with your order details, payment confirmation screenshot, and delivery address.</p>
+            
+            <p><strong>Delivery Information:</strong> Free delivery in Lagos & Abuja. ₦1,500 flat rate to other states. Delivery within 2-5 business days.</p>
+            
+            <div style="display: flex; gap: 15px; margin-top: 2rem; flex-wrap: wrap;">
+                <button class="btn" id="confirm-payment-btn">I've Made Payment</button>
+                <button class="btn" id="cancel-checkout" style="background: #ccc; color: #333;">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Buttons -->
+    <a href="https://wa.me/2348145927410?text=Hello%20Caris%20V%20Nigeria,%20I%20have%20a%20question%20about%20your%20products" class="floating-btn whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <button class="floating-btn back-to-top" id="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Product Data for Caris V Nigeria (Prices in Naira)
+        const products = [
+            // Reproductive Health (25 products)
+            { id: 1, name: "Fertility Support Complex", 
+            category: "reproductive",
+             price: 7500,
+              image: "image/ChatGPT Image Feb 4, 2026, 04_34_46 AM.png",
+               description: "Male reproductive enhncement",
+                badge: "Bestseller" },
+            { id: 2, name: "Hormone Balance Pro",
+             category: "reproductive", 
+             price: 8500, 
+             image: "image/ChatGPT Image Feb 5, 2026, 10_44_56 PM.png",
+              description: "Natural hormone regulation support",
+               badge: "New" },
+            { id: 3, name: "Body enhancement", 
+            category: "reproductive",
+             price: 6200,
+              image:"image/ChatGPT Image Feb 5, 2026, 11_06_40 PM.png",
+               description: "Big breast curve gummies",
+                badge: "" },
+            { id: 4, name: "Vagina health",
+             category: "reproductive", price: 12500, 
+             image:"image/IMG-20260116-WA0090.jpg" ,
+              description: "Natural remedy for vagina bacteria etcetra",
+               badge: "" },
+            { id: 5, name: "Body goals",
+             category: "reproductive", 
+             price: 5500, 
+             image: "image/Photo from techdailymummydee (30).jpg", 
+             description: "BBL ",
+              badge: "" },
+            
+            // Glutathione (25 products)
+            { id: 6, name: "Hair Skin and nails gummies", 
+            category: "gummies", price: 10000, 
+            image:"image/ChatGPT Image Feb 5, 2026, 05_16_34 PM.png", 
+            description: "For your hair skin and nails", 
+            badge: "Popular" },
+
+            { id: 7, name: "Probiotic gummies", 
+            category: "gummies", 
+            price: 8000, 
+            image: "image/ChatGPT Image Feb 5, 2026, 05_36_42 PM.png",
+             description: "Keep your vagina ordourless", badge: "" },
+
+            { id: 8, name: "Omega + DH for kids",
+             category: "gummies", price: 10500,
+              image:"image/Image3.jpg" ,
+               description: "Advanced formula for kids",
+                badge: "Premium" },
+
+            { id: 9, name: "Flat Tummy gummies",
+             category: "gummies",
+              price: 7000,
+               image: "image/Photo from techdailymummydee (33).jpg",
+                description: "Professional-grade injectable formula", 
+                badge: "" },
+
+            { id: 10, name: "anti aging gummies",
+             category: "gummies",
+              price: 8500,
+               image: "image/Photo from techdailymummydee (45).jpg",
+               description: "Stay younger and fresher",
+                badge: "" },
+            
+            // Vitamins (25 products)
+            { id: 11, name: "Vitamin E Gummies",
+             category: "vitamins",
+              price: 7500,
+               image: "image/Photo from techdailymummydee (29).jpg",
+                description: "High potency Vitamin E ",
+                 badge: "" },
+
+            { id: 12, name: "Vitamin D3 + k2",
+            category: "vitamins",
+            price:7500,
+             image:"image/ChatGPT Image Feb 20, 2026, 10_06_50 AM.png",
+              description: "Comprehensive daily nutrient support",
+               badge: "" },
+
+            { id: 13, name: "vitamins",
+            category: "vitamins",
+             price: 9500,
+              image: "image/Photo from techdailymummydee (61).jpg", 
+              description: "Energy and nervous system support",
+               badge: "" },
+               
+            { id: 14, name: "Big Vitamin",
+             category: "vitamins", 
+             price: 6500,
+              image: "image/Photo from techdailymummydee (26).jpg", 
+              description: "vitamin",
+               badge: "" },
+
+            { id: 15, name: "Pure Herbs",
+             category: "vitamins", price: 7200,
+              image:"image/ChatGPT Image Feb 5, 2026, 11_07_19 PM.png" ,
+               description: "For healthy blood and energy levels",
+                badge: "" },
+            
+            // Skin & Beauty (25 products)
+            { id: 16, name: " Marine Collagen",
+             category: "skin", price: 17500,
+              image: "image/ChatGPT Image Feb 5, 2026, 04_54_08 PM.png",
+               description: "For skin elasticity and joint health",
+               badge: "" },
+
+            { id: 17, name: "Collagen + biotin",
+             category: "skin",
+              price: 10000,
+               image:"image/IMG-20260116-WA0088.jpg",
+                description: "Deep hydration for youthful skin",
+                 badge: "" },
+
+            { id: 18, name: "Quattrox Complexion 12",
+             category: "skin",
+              price: 8900,
+               image:"image/Photo from techdailymummydee (74).jpg",
+                description: "For lightening and whitening of the skin",
+                 badge: "" },
+
+            { id: 19, name: "Anti-Aging Complex", 
+            category: "skin",
+             price: 28500,
+              image:"image/IMG-20260116-WA0085.jpg" ,
+               description: "Advanced formula for youthful appearance",
+                badge: "Premium" },
+
+            { id: 20, name: "Collagen Peptide",
+             category: "skin",
+              price: 9500,
+               image:"image/image1.png" , 
+               description: "REMOVE WRINKLES  ",
+                badge: "" },
+
+                  { id: 21, name: "Collagen Peptide C++",
+             category: "skin",
+              price: 9500,
+               image:"image/IMG-20260116-WA0083.jpg" , 
+               description: "Natural approach to clear skin",
+                badge: "" },
+
+                 { id: 22, name: "Gluthathoine Super Whitening",
+             category: "skin",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (75).jpg", 
+               description: "Super whitening",
+                badge: "" },
+
+                 { id: 23, name: "Neutro Skin",
+             category: "skin",
+              price: 12500,
+               image:"image/Photo from techdailymummydee (76).jpg", 
+               description: "Natural approach to cwhitening the skin",
+                badge: "" },
+                
+                 { id: 24, name: "Veniscy 188",
+             category: "skin",
+              price: 13500,
+               image: "image/Photo from techdailymummydee (77).jpg", 
+               description: "Clear skin, super whithnening",
+                badge: "" },
+                
+                 { id: 25, name: "Marine Collagen",
+             category: "skin",
+              price: 13500,
+image:"image/ChatGPT Image Feb 5, 2026, 05_13_56 PM.png",
+               description: "Natural approach to clear skin",
+                badge: "" }, 
+
+                  { id: 26, name: "Collagen",
+             category: "skin",
+              price: 13500,
+               image:"image/IMG-20260116-WA0079.jpg"
+               , 
+               description: "Natural approach to clear skin",
+                badge: "" }, 
+                
+                  { id: 27, name: "Frozen Collagen ",
+             category: "skin",
+              price: 13500,
+               image:"image/IMG-20260116-WA0099.jpg" , 
+               description: "Whitening * 10",
+                badge: "" }, 
+                
+                { id: 28, name: "Fibroid Tablet Candy",
+             category: "reproductive",
+              price: 10500,
+               image:"image/IMG-20260116-WA0080.jpg", 
+               description: "Helps clear out fibroids",
+                badge: "" }, 
+                
+                  { id: 29, name: "Vagina Probiotic",
+             category: "reproductive",
+              price: 11500,
+               image:"image/Photo from techdailymummydee (10).jpg", 
+               description: "Good biotics for good vagina PH",
+                badge: "" }, 
+                
+                  { id: 30, name: "Women probiotics",
+             category: "reproductive",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (9).jpg" , 
+               description: "Natural approach to clear skin",
+                badge: "" }, 
+                
+                  { id: 31, name: "Collagen C++",
+             category: "skin",
+              price: 11500,
+               image:"image/IMG-20260116-WA0083.jpg" , 
+               description: "Natural approach to clear skin",
+                badge: "" }, 
+                
+                  { id: 32, name: "Smokers Tea",
+             category: "skin",
+              price: 8500,
+               image:"image/IMG-20260116-WA0084.jpg", 
+               description: "clear and healthy lungs",
+                badge: "" }, 
+                
+                  { id: 33, name: "Menofix",
+             category: "reproductive",
+              price: 13500,
+               image:"image/IMG-20260116-WA0092.jpg" , 
+               description: "Menofix ",
+                badge: "" }, 
+                
+                  { id: 34, name: "Jabaik",
+             category: "reproductive",
+              price: 5500,
+               image:"image/IMG-20260116-WA0086.jpg" , 
+               description: "Longevity",
+                badge: "" }, 
+                
+                  { id: 35, name: "Magnesium Glycinate",
+             category: "vitamins",
+              price: 9500,
+               image:"image/IMG-20260116-WA0096.jpg", 
+               description: "Vitamin supplements",
+                badge: "" }, 
+                
+                  { id: 36, name: "Weight Gain Gummies",
+             category: "gummies",
+              price: 13500,
+               image:"image/IMG-20260116-WA0094.jpg", 
+               description: "add some more weight using this formula",
+                badge: "" }, 
+
+                 { id: 37, name: "Lung Smoker Tea",
+             category: "skin",
+              price: 13500,
+               image:"image/IMG-20260116-WA0082.jpg" , 
+               description: "Detoxifies the lungs good for smokers.",
+                badge: "" }, 
+
+                 { id: 38, name: "Women Probiotic Gummies",
+             category: "reproductive",
+              price: 13500,
+               image:"image/ChatGPT Image Feb 25, 2026, 05_55_38 PM.png", 
+               description: "Keep you vagina Ph level, smelling nice and fresh",
+                badge: "" }, 
+
+                 { id: 39, name: "Vitamin E",
+             category: "vitamins",
+              price: 8500,
+               image:"image/Photo from techdailymummydee (61).jpg", 
+               description: "Immunizes and support",
+                badge: "" }, 
+
+                 { id: 40, name: "Gluthathoine",
+             category: "skin",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (17).jpg", 
+               description: "Fair and white skin",
+                badge: "" }, 
+
+                { id: 41, name: "Magnesium & Calcium",
+             category: "vitamins",
+              price: 9000,
+               image: "image/Photo from techdailymummydee (41).jpg", 
+               description: "Strong bones and teeth",
+                badge: "" }, 
+                
+                 { id: 42, name: "Make It Big",
+             category: "reproductive",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (24).jpg", 
+               description: "Best for our system",
+                badge: "" }, 
+
+               { id: 43, name: "Double bum bum",
+             category: "reproductive",
+              price: 9500,
+               image:"image/IMG-20260116-WA0095.jpg" , 
+               description: "increade your bum bum ",
+                badge: "" }, 
+                
+               { id: 44, name: "Penis Enlargement Oil",
+             category: "Reproductive",
+              price:5500,
+               image:  "image/IMG-20260116-WA0098.jpg",
+               description: "Natural growth, no side effects ",
+                badge: "" },   
+
+  
+               { id: 45, name: "28 days slimmming capsule",
+             category: "skin",
+              price: 10500,
+               image: "image/Photo from techdailymummydee (5).jpg",
+               description: "Loose weight in 28 days",
+                badge: "" },   
+
+                  
+               { id: 46, name: "Multi Collagen Complex",
+             category: "Collagen",
+              price: 12500,
+               image:"image/Photo from techdailymummydee (12).jpg" , 
+               description: "Natural approach to clear and bright skin",
+                badge: "" },   
+
+                  
+               { id: 47, name: "Collagen & Gluta Glow ",
+             category: "Collagen",
+              price: 22500,
+               image:"image/Photo from techdailymummydee (13).jpg" , 
+               description: "Natural glow, whitening without any side effect",
+                badge: "" },   
+
+                  
+               { id: 48, name: "Ginseng",
+             category: "vitamins",
+              price: 10500,
+               image: "image/Photo from techdailymummydee (70).jpg", 
+               description: "Natural approach to clear skin",
+                badge: "" },   
+
+                
+               { id: 49, name: "Curvy weight gain",
+             category: "reproductive",
+              price: 15500,
+               image:"image/Photo from techdailymummydee (42).jpg" , 
+               description: "Natural approach gaining weight",
+                badge: "" },   
+
+                  
+               { id: 50, name: "Fast Weight Gain Capsules",
+             category: "skin",
+              price: 13500,
+               image:"image/Photo from techdailymummydee (52).jpg" , 
+               description: "Get your body toned",
+                badge: "" },   
+
+                 
+               { id: 51, name: "Dietary Supplements",
+             category: "vitamins",
+              price: 8500,
+               image:"image/image2.png" , 
+               description: "Vitamins to make you better",
+                badge: "" },   
+
+                  
+               { id: 52, name: "Hystrong syrup",
+             category: "reproductive",
+              price: 5500,
+               image: "image/Photo from techdailymummydee (3).jpg", 
+               description: "Longer stamina, better finish",
+                badge: "" },   
+
+                  
+               { id: 53, name: "Berberbine",
+             category: "vitamins",
+              price: 13500,
+               image:"image/Photo from techdailymummydee (8).jpg", 
+               description: "Blood Sugar Blend",
+                badge: "" },   
+
+                 
+               { id: 54, name: "Syrop",
+             category: "reproductive",
+              price: 6500,
+               image: "image/Photo from techdailymummydee (67).jpg", 
+               description: "Africian and herbal extract for fuller hips and shape",
+                badge: "" },   
+
+                  
+               { id: 55, name: "Gluta Whitening",
+             category: "skin",
+              price: 8500,
+               image:"image/Photo from techdailymummydee (34).jpg", 
+               description: "For a fairer and whiter, glassy skin",
+                badge: "" },   
+
+                  
+               { id: 56, name: "Dietary Supplements",
+             category: "vitamins",
+              price: 16500,
+               image:"image/Photo from techdailymummydee (60).jpg" , 
+               description: "Your body deserves all the minerals",
+                badge: "" },   
+
+                  
+               { id: 57, name: "Gluthathoine 1600mg",
+             category: "skin",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (18).jpg" , 
+               description: "Get fairer whiter skin ",
+                badge: "" },   
+
+                  
+               { id: 58, name: "Kidney cleaning",
+             category: "skin",
+              price: 8500,
+               image:"image/Photo from techdailymummydee (35).jpg" , 
+               description: "kidney care and cleaning to avoid stones",
+                badge: "" },   
+
+                 
+               { id: 59, name: "Bioric Vagina Tightening",
+             category: "skin",
+              price: 15500,
+               image:"image/Photo from techdailymummydee (39).jpg", 
+               description: "Maintain your vagina ph balance,",
+                badge: "" },   
+
+                  
+               { id: 60, name: "Co Enzyme Q10",
+             category: "Vitamins",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (27).jpg" , 
+               description: "Supports heart issues",
+                badge: "" },   
+
+                  
+               { id: 61, name: "Gluthathoine Nano",
+             category: "skin",
+              price: 9500,
+               image:"image/Photo from techdailymummydee (19).jpg",
+                description: "Get a whiter skin",
+                badge: "" },   
+  
+               { id: 62, name: "Crystal Whutening",
+             category: "skin",
+              price: 11500,
+               image: "image/Photo from techdailymummydee (20).jpg", 
+               description: "Extra whitening",
+                badge: "" },   
+
+                  { id: 63, name: "Gluthathone 19000mg",
+             category: "skin",
+              price: 13500,
+               image:"image/Photo from techdailymummydee (22).jpg", 
+               description: "Hyper skin whitening",
+                badge: "" },   
+
+
+                  { id: 64, name: "Sam to nu, Collagen peptide",
+             category: "skin",
+              price: 9500,
+               image:"image/Photo from techdailymummydee (23).jpg" , 
+               description: "Fairer and whiter skin",
+                badge: "" },   
+
+                  { id: 65, name: "MaxMan",
+             category: "Reproductive",
+              price: 9500,
+               image:"image/IMG-20260116-WA0094.jpg" , 
+               description: "The secret to a lasting Formulae",
+                badge: "" },   
+
+                { id: 66, name: "Gluthathoine and vitamin collagen ",
+             category: "skin",
+              price: 7500,
+               image:"image/Photo from techdailymummydee (63).jpg", 
+               description: "For clearer and whitter glossy look",
+                badge: "" },   
+
+                  { id: 67, name: "Men Fertility",
+             category: "reproductive",
+              price: 18500,
+               image:"image/Photo from techdailymummydee (50).jpg" , 
+               description: "Helps boos male reproductive organ",
+                badge: "" },   
+
+                  { id: 68, name: "weight gainer",
+             category: "skin",
+              price: 13500,
+               image:"image/Photo from techdailymummydee (53).jpg", 
+               description: "Gain some weight with this capsule",
+                badge: "" },   
+
+  { id: 69, name: "Mens enlargement oil",
+             category: "reproductive",
+              price: 7500,
+               image:"image/Photo from techdailymummydee (65).jpg" , 
+               description: "Enlarge your reproductive organ",
+                badge: "" },   
+
+
+                { id: 70, name: "Folic Acid",
+             category: "reproductive",
+              price: 10500,
+               image: "image/Photo from techdailymummydee (28).jpg", 
+               description: "Get premium folic acid",
+                badge: "" },   
+
+                  { id: 71, name: "Madmax",
+             category: "reproductive",
+              price: 11500,
+               image:"image/Photo from techdailymummydee (2).jpg" , 
+               description: "Natural approach to clear skin",
+                badge: "" },   
+
+                  { id: 72, name: "Liposomal collagen",
+             category: "skin",
+              price: 8500,
+               image:"image/Photo from techdailymummydee (51).jpg" , 
+               description: "High dose of collagen",
+                badge: "" },   
+
+                  { id: 73, name: "Collagen glowing powder",
+             category: "skin",
+              price: 9500,
+               image: "image/Photo from techdailymummydee (11).jpg", 
+               description: "Skin whitening",
+                badge: "" },   
+
+                  { id: 74, name: "Myo Inostol",
+             category: "Vitamins",
+              price: 10500,
+               image:"image/Photo from techdailymummydee (14).jpg", 
+               description: "minerals ",
+                badge: "" },   
+
+
+
+                 { id: 76, name: "Calcuim",
+             category: "vitamins",
+              price: 8500,
+               image:"image/Photo from techdailymummydee (41).jpg" , 
+               description: "More minerals in the body",
+                badge: "" },   
+
+                  { id: 77, name: "Candy whitening collagen",
+             category: "skin",
+              price: 10500,
+               image: "image/ChatGPT Image Feb 12, 2026, 11_12_41 AM (1).png", 
+               description: "Skin whitening",
+                badge: "" },   
+
+                 { id: 78, name: "Hunger Control",
+             category: "Vitamin",
+              price: 6500,
+               image: "image/Photo from techdailymummydee (62).jpg", 
+               description: "Reduce appetite",
+                badge: "" },   
+
+                  { id: 79, name: "Apple Cidar",
+             category: "Vitamin",
+              price: 9500,
+               image:"image/ChatGPT Image Feb 14, 2026, 04_28_38 PM.png", 
+               description: "Detoxifies the body",
+                badge: "" },   
+
+                 { id: 80, name: "Fish Oil" ,
+             category: "Vitamin",
+              price: 7500,
+               image: "image/ChatGPT Image Feb 19, 2026, 04_47_14 AM.png", 
+               description: "More nutrients in the body",
+                badge: "" },   
+
+                 
+
+                  { id: 82, name: "30 Days Detox",
+             category: "skin",
+              price: 10500,
+               image: "image/ChatGPT Image Feb 4, 2026, 04_38_05 AM.png", 
+               description: "Natural approach to clear skin",
+                badge: "" },   
+
+                  { id: 83, name: "Gluthoine Whitening Gummies",
+             category: "skin",
+              price: 14500,
+               image:"image/Photo from techdailymummydee.jpg" , 
+               description: "Natural approach to clear skin",
+                badge: "" },  
+
+  { id: 84, name: "Skin Whitening",
+             category: "skin",
+              price: 8500,
+               image:"image/Skin gluthainone.jpg" , 
+               description: "Skin whitening ",
+                badge: "" },   
+  { id: 85, name: "Breast Reduction",
+             category: "Reproductive",
+              price: 9500,
+               image:"image/breast reduction.jpg" , 
+               description: "Reduce your breast with this natural supplements",
+                badge: "" },   
+
+                  { id:86, name: "Gluthoine Collagen",
+             category: "skin",
+              price: 8000,
+               image: "image/Photo from techdailymummydee (66).jpg", 
+               description: "Natural approach to clear skin",
+                badge: "" },   
+
+                 { id: 87, name: "African Viagra",
+             category: "reproductive",
+              price: 5500,
+               image:"image/Photo from techdailymummydee (68).jpg" , 
+               description: "Keeps skin refreshed and hydrated",
+                badge: "" },   
+
+                 { id: 88, name: "Ultimate Power Source",
+             category: "reproductive",
+              price: 5500,
+               image: "image/IMG-20260116-WA0097.jpg", 
+               description: "Natural approach to clear skin",
+                badge: "" },   
+
+                  { id: 89, name: "Penis Enlargement",
+             category: "skin",
+              price: 7500,
+               image: "image/Photo from techdailymummydee (7).jpg", 
+               description: "Natural approach to clear skin",
+                badge: "" },   
+
+                  { id: 90, name: "Collagen",
+             category: "skin",
+              price: 13500,
+               image:"image/ChatGPT Image Feb 19, 2026, 04_56_52 AM.png", 
+               description: "Shining , spotless skin",
+                badge: "" },   
+
+                  { id: 91, name: "Biotin Gummies",
+             category: "Gummies",
+              price: 8500,
+               image: "image/ChatGPT Image Feb 20, 2026, 10_13_52 AM.png", 
+               description: "Natural approach to clear and spotless skin",
+                badge: "" },   
+
+                  { id: 92, name: "Vitamin c 250g",
+             category: "Gummies",
+              price: 9000,
+               image:"image/IMG-20260116-WA0089.jpg", 
+               description: "Delicioud and good for your skin",
+                badge: "" },   
+
+                  { id: 93, name: "Ova Boost",
+             category: "reproductive",
+              price: 9500,
+               image:"image/Photo from techdailymummydee (55).jpg", 
+               description: "Boost your ovaries",
+                badge: "" },   
+
+                 
+
+                 { id: 95, name: "Collagen Gummies",
+             category: "Gummies",
+              price: 8500,
+               image: "image/Photo from techdailymummydee (47).jpg", 
+               description: "sewwt delicious gummies perfect for your skin",
+                badge: "" },   
+
+                 { id: 96, name: "  Boric Acid",
+             category: "vitamins",
+              price: 13500,
+               image: "image/Photo from techdailymummydee (59).jpg", 
+               description: "nutritious to the body",
+                badge: "" },   
+
+                            
+                  
+
+              
+                
+                
+        ];
+
+        // Generate remaining products (total 100) with Naira prices
+        for (let i = 21; i <= 100; i++) {
+            const categories = ["reproductive", "gummies", "vitamins", "skin"];
+            const category = categories[Math.floor(Math.random() * categories.length)];
+            
+            let name = "";
+            let price = 0;
+            let badge = "";
+            
+            // Determine product name and price based on category (in Naira)
+            switch(category) {
+                case "reproductive":
+                    const reproductiveNames = ["Fertility Support", "Hormone Balance", "Prenatal Formula", "Menopause Support", "Reproductive Wellness"];
+                    name = `${reproductiveNames[Math.floor(Math.random() * reproductiveNames.length)]} ${i}`;
+                    price = 12000 + Math.floor(Math.random() * 15000);
+                    break;
+                case "gummies":
+                    const glutathioneNames = ["Glutathione Complex", "Skin Brightening", "Radiant Skin", "Glow Formula", "Whitening Supplement"];
+                    name = `${glutathioneNames[Math.floor(Math.random() * glutathioneNames.length)]} ${i}`;
+                    price = 18000 + Math.floor(Math.random() * 25000);
+                    break;
+                case "vitamins":
+                    const vitaminNames = ["Vitamin Complex", "Immune Support", "Daily Vitality", "Energy Formula", "Wellness Blend"];
+                    name = `${vitaminNames[Math.floor(Math.random() * vitaminNames.length)]} ${i}`;
+                    price = 6000 + Math.floor(Math.random() * 12000);
+                    break;
+                case "skin":
+                    const skinNames = ["Collagen Boost", "Skin Renewal", "Beauty Complex", "Anti-Aging Formula", "Youthful Glow"];
+                    name = `${skinNames[Math.floor(Math.random() * skinNames.length)]} ${i}`;
+                    price = 11000 + Math.floor(Math.random() * 20000);
+                    break;
+            }
+            
+            // Round to nearest 500 Naira
+            price = Math.round(price / 500) * 500;
+            
+            // Random badge (20% chance)
+            if (Math.random() > 0.8) {
+                badge = Math.random() > 0.5 ? "New" : "Bestseller";
+            }
+            
+            products.push({
+                id: i,
+                name: name,
+                category: category,
+                price: price,
+                image:"image/Photo from techdailymummydee (59).jpg" ,
+                description: `Pharmacy-grade ${category.replace('_', ' ')} supplement for optimal wellness`,
+                badge: badge
+            });
+        }
+
+        // Shopping Cart
+        let cart = [];
+        let currentPage = 1;
+        const productsPerPage = 20;
+        let filteredProducts = [...products];
+        let activeCategory = "all";
+
+        // DOM Elements
+        const navbar = document.getElementById('navbar');
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        const productsGrid = document.getElementById('products-grid');
+        const pagination = document.getElementById('pagination');
+        const cartToggle = document.getElementById('cart-toggle');
+        const cartModal = document.getElementById('cart-modal');
+        const closeCart = document.getElementById('close-cart');
+        const cartItemsContainer = document.getElementById('cart-items');
+        const cartCount = document.getElementById('cart-count');
+        const cartTotalPrice = document.getElementById('cart-total-price');
+        const checkoutBtn = document.getElementById('checkout-btn');
+        const checkoutModal = document.getElementById('checkout-modal');
+        const cancelCheckout = document.getElementById('cancel-checkout');
+        const confirmPaymentBtn = document.getElementById('confirm-payment-btn');
+        const checkoutAmount = document.getElementById('checkout-amount');
+        const backToTop = document.getElementById('back-to-top');
+        const contactForm = document.getElementById('contactForm');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const featureCards = document.querySelectorAll('.feature-card');
+        const testimonialCards = document.querySelectorAll('.testimonial-card');
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load initial products
+            renderProducts();
+            renderPagination();
+            
+            // Set up event listeners
+            setupEventListeners();
+            
+            // Update cart display
+            updateCartDisplay();
+            
+            // Initialize scroll animations
+            initScrollAnimations();
+        });
+
+        // Set up event listeners
+        function setupEventListeners() {
+            // Navbar scroll effect
+            window.addEventListener('scroll', handleScroll);
+            
+            // Hamburger menu toggle
+            hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+                hamburger.innerHTML = navLinks.classList.contains('active') 
+                    ? '<i class="fas fa-times"></i>' 
+                    : '<i class="fas fa-bars"></i>';
+            });
+            
+            // Close mobile menu when clicking a link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('active');
+                    hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+            
+            // Filter buttons
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Update active button
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Update active category
+                    activeCategory = this.getAttribute('data-category');
+                    
+                    // Apply filter
+                    applyCategoryFilter();
+                });
+            });
+            
+            // Cart toggle
+            cartToggle.addEventListener('click', toggleCart);
+            closeCart.addEventListener('click', toggleCart);
+            
+            // Checkout flow
+            checkoutBtn.addEventListener('click', openCheckout);
+            cancelCheckout.addEventListener('click', closeCheckout);
+            confirmPaymentBtn.addEventListener('click', confirmPayment);
+            
+            // Back to top button
+            backToTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+            
+            // Contact form submission
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! Our pharmacist will contact you within 24 hours.');
+                this.reset();
+            });
+            
+            // Add to cart event delegation
+            productsGrid.addEventListener('click', function(e) {
+                if (e.target.classList.contains('add-to-cart')) {
+                    const productId = parseInt(e.target.getAttribute('data-id'));
+                    addToCart(productId);
+                }
+            });
+            
+            // Remove from cart event delegation
+            cartItemsContainer.addEventListener('click', function(e) {
+                if (e.target.classList.contains('cart-item-remove')) {
+                    const productId = parseInt(e.target.getAttribute('data-id'));
+                    removeFromCart(productId);
+                }
+            });
+        }
+
+        // Handle scroll events
+        function handleScroll() {
+            // Navbar background on scroll
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            
+            // Back to top button visibility
+            if (window.scrollY > 500) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+            
+            // Scroll animations
+            animateOnScroll(featureCards);
+            animateOnScroll(document.querySelectorAll('.product-card'));
+            animateOnScroll(testimonialCards);
+        }
+
+        // Initialize scroll animations
+        function initScrollAnimations() {
+            // Initial check for elements in viewport
+            animateOnScroll(featureCards);
+            animateOnScroll(document.querySelectorAll('.product-card'));
+            animateOnScroll(testimonialCards);
+            
+            // Set up Intersection Observer for future elements
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            // Observe feature cards
+            featureCards.forEach(card => observer.observe(card));
+            
+            // Observe testimonial cards
+            testimonialCards.forEach(card => observer.observe(card));
+        }
+
+        // Animate elements on scroll
+        function animateOnScroll(elements) {
+            const windowHeight = window.innerHeight;
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+
+        // Format price with Nigerian Naira symbol and comma separators
+        function formatPrice(price) {
+            return `<span class="naira-symbol">₦</span>${price.toLocaleString('en-NG')}`;
+        }
+
+        // Apply category filter
+        function applyCategoryFilter() {
+            if (activeCategory === "all") {
+                filteredProducts = [...products];
+            } else {
+                filteredProducts = products.filter(product => product.category === activeCategory);
+            }
+            
+            // Reset to first page
+            currentPage = 1;
+            
+            // Update display
+            renderProducts();
+            renderPagination();
+        }
+
+        // Render products based on current page
+        function renderProducts() {
+            productsGrid.innerHTML = '';
+            
+            const startIndex = (currentPage - 1) * productsPerPage;
+            const endIndex = startIndex + productsPerPage;
+            const productsToShow = filteredProducts.slice(startIndex, endIndex);
+            
+            if (productsToShow.length === 0) {
+                productsGrid.innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: 3rem; background: white; border-radius: 10px; box-shadow: 0 4px 12px var(--shadow);">
+                        <h3>No products found</h3>
+                        <p>Try selecting a different category</p>
+                        <button class="btn btn-small" id="show-all-products" style="margin-top: 1rem;">Show All Products</button>
+                    </div>
+                `;
+                
+                document.getElementById('show-all-products')?.addEventListener('click', () => {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    document.querySelector('[data-category="all"]').classList.add('active');
+                    activeCategory = "all";
+                    applyCategoryFilter();
+                });
+                
+                return;
+            }
+            
+            productsToShow.forEach(product => {
+                const productCard = document.createElement('div');
+                productCard.className = 'product-card';
+                productCard.innerHTML = `
+                    ${product.badge ? `<div class="product-badge">${product.badge}</div>` : ''}
+                    <div class="product-img" style="background-image: url('${product.image}')"></div>
+                    <div class="product-info">
+                        <div class="product-category">${formatCategory(product.category)}</div>
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-description">${product.description}</p>
+                        <div class="product-price">${formatPrice(product.price)}</div>
+                        <div class="product-actions">
+                            <button class="add-to-cart" data-id="${product.id}">Add to Cart</button>
+                        </div>
+                    </div>
+                `;
+                productsGrid.appendChild(productCard);
+            });
+            
+            // Trigger animation for new cards
+            setTimeout(() => {
+                animateOnScroll(document.querySelectorAll('.product-card'));
+            }, 100);
+        }
+
+        // Render pagination buttons
+        function renderPagination() {
+            pagination.innerHTML = '';
+            const totalPages = Math.ceil(filteredProducts.length / productsPerPage);
+            
+            if (totalPages <= 1) return;
+            
+            // Previous button
+            const prevButton = document.createElement('button');
+            prevButton.className = 'pagination-btn';
+            prevButton.innerHTML = '<i class="fas fa-chevron-left"></i>';
+            prevButton.disabled = currentPage === 1;
+            prevButton.addEventListener('click', () => {
+                if (currentPage > 1) {
+                    currentPage--;
+                    renderProducts();
+                    renderPagination();
+                    window.scrollTo({ top: document.getElementById('shop').offsetTop - 100, behavior: 'smooth' });
+                }
+            });
+            pagination.appendChild(prevButton);
+            
+            // Page number buttons
+            const maxVisiblePages = 5;
+            let startPage = Math.max(1, currentPage - Math.floor(maxVisiblePages / 2));
+            let endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+            
+            // Adjust start page if we're near the end
+            if (endPage - startPage + 1 < maxVisiblePages) {
+                startPage = Math.max(1, endPage - maxVisiblePages + 1);
+            }
+            
+            // First page button if needed
+            if (startPage > 1) {
+                const firstButton = document.createElement('button');
+                firstButton.className = 'pagination-btn';
+                firstButton.textContent = '1';
+                firstButton.addEventListener('click', () => {
+                    currentPage = 1;
+                    renderProducts();
+                    renderPagination();
+                    window.scrollTo({ top: document.getElementById('shop').offsetTop - 100, behavior: 'smooth' });
+                });
+                pagination.appendChild(firstButton);
+                
+                if (startPage > 2) {
+                    const ellipsis = document.createElement('span');
+                    ellipsis.className = 'pagination-ellipsis';
+                    ellipsis.textContent = '...';
+                    pagination.appendChild(ellipsis);
+                }
+            }
+            
+            // Page number buttons
+            for (let i = startPage; i <= endPage; i++) {
+                const pageButton = document.createElement('button');
+                pageButton.className = `pagination-btn ${i === currentPage ? 'active' : ''}`;
+                pageButton.textContent = i;
+                pageButton.addEventListener('click', () => {
+                    currentPage = i;
+                    renderProducts();
+                    renderPagination();
+                    window.scrollTo({ top: document.getElementById('shop').offsetTop - 100, behavior: 'smooth' });
+                });
+                pagination.appendChild(pageButton);
+            }
+            
+            // Last page button if needed
+            if (endPage < totalPages) {
+                if (endPage < totalPages - 1) {
+                    const ellipsis = document.createElement('span');
+                    ellipsis.className = 'pagination-ellipsis';
+                    ellipsis.textContent = '...';
+                    pagination.appendChild(ellipsis);
+                }
+                
+                const lastButton = document.createElement('button');
+                lastButton.className = 'pagination-btn';
+                lastButton.textContent = totalPages;
+                lastButton.addEventListener('click', () => {
+                    currentPage = totalPages;
+                    renderProducts();
+                    renderPagination();
+                    window.scrollTo({ top: document.getElementById('shop').offsetTop - 100, behavior: 'smooth' });
+                });
+                pagination.appendChild(lastButton);
+            }
+            
+            // Next button
+            const nextButton = document.createElement('button');
+            nextButton.className = 'pagination-btn';
+            nextButton.innerHTML = '<i class="fas fa-chevron-right"></i>';
+            nextButton.disabled = currentPage === totalPages;
+            nextButton.addEventListener('click', () => {
+                if (currentPage < totalPages) {
+                    currentPage++;
+                    renderProducts();
+                    renderPagination();
+                    window.scrollTo({ top: document.getElementById('shop').offsetTop - 100, behavior: 'smooth' });
+                }
+            });
+            pagination.appendChild(nextButton);
+        }
+
+        // Format category for display
+        function formatCategory(category) {
+            const categoryMap = {
+                "reproductive": "Reproductive Health",
+                "glutathione": "Glutathione",
+                "vitamins": "Vitamins",
+                "skin": "Skin & Beauty"
+            };
+            
+            return categoryMap[category] || category;
+        }
+
+        // Cart functions
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const existingItem = cart.find(item => item.id === productId);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    ...product,
+                    quantity: 1
+                });
+            }
+            
+            updateCartDisplay();
+            
+            // Show confirmation
+            const addButton = document.querySelector(`[data-id="${productId}"]`);
+            const originalText = addButton.textContent;
+            addButton.textContent = 'Added!';
+            addButton.style.backgroundColor = 'var(--medical-blue)';
+            
+            setTimeout(() => {
+                addButton.textContent = originalText;
+                addButton.style.backgroundColor = '';
+            }, 1000);
+        }
+
+        function removeFromCart(productId) {
+            cart = cart.filter(item => item.id !== productId);
+            updateCartDisplay();
+        }
+
+        function updateCartDisplay() {
+            // Update cart count
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            
+            // Update cart items display
+            cartItemsContainer.innerHTML = '';
+            
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = '<p style="text-align: center; color: var(--text-light); padding: 2rem;">Your cart is empty</p>';
+                cartTotalPrice.innerHTML = '<span class="naira-symbol">₦</span>0.00';
+                return;
+            }
+            
+            let totalPrice = 0;
+            
+            cart.forEach(item => {
+                totalPrice += item.price * item.quantity;
+                
+                const cartItem = document.createElement('div');
+                cartItem.className = 'cart-item';
+                cartItem.innerHTML = `
+                    <div class="cart-item-img" style="background-image: url('${item.image}')"></div>
+                    <div class="cart-item-info">
+                        <h4 class="cart-item-name">${item.name}</h4>
+                        <div class="cart-item-category">${formatCategory(item.category)}</div>
+                        <p class="cart-item-price">${formatPrice(item.price)} x ${item.quantity}</p>
+                        <button class="cart-item-remove" data-id="${item.id}">Remove</button>
+                    </div>
+                `;
+                
+                cartItemsContainer.appendChild(cartItem);
+            });
+            
+            cartTotalPrice.innerHTML = formatPrice(totalPrice);
+        }
+
+        function toggleCart() {
+            cartModal.classList.toggle('active');
+        }
+
+        // Checkout functions
+        function openCheckout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty. Add some products first!');
+                return;
+            }
+            
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            checkoutAmount.innerHTML = formatPrice(totalPrice);
+            
+            // Close cart modal
+            cartModal.classList.remove('active');
+            
+            // Open checkout modal
+            setTimeout(() => {
+                checkoutModal.classList.add('active');
+            }, 300);
+        }
+
+        function closeCheckout() {
+            checkoutModal.classList.remove('active');
+        }
+
+        function confirmPayment() {
+            // Prepare order details for WhatsApp message
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            let orderDetails = `CARIS V PHARMACY ORDER (Nigeria)\n\n`;
+            orderDetails += `ORDER DETAILS:\n`;
+            
+            cart.forEach(item => {
+                orderDetails += `• ${item.name} (${formatCategory(item.category)}) - ${item.quantity} x ${formatPrice(item.price)}\n`;
+            });
+            
+            orderDetails += `\nTOTAL AMOUNT: ${formatPrice(totalPrice)}`;
+            orderDetails += `\n\nI have made the payment via bank transfer to GTB. Please confirm my order.\n`;
+            orderDetails += `\nDELIVERY ADDRESS:\n[Please provide your full address here]`;
+            
+            // Encode the message for URL
+            const encodedMessage = encodeURIComponent(orderDetails);
+            
+            // Nigerian WhatsApp number
+            const whatsappNumber = "2348145927410";
+            
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // Close checkout modal
+            closeCheckout();
+            
+            // Clear the cart
+            cart = [];
+            updateCartDisplay();
+            
+            // Redirect to WhatsApp
+            setTimeout(() => {
+                window.open(whatsappURL, '_blank');
+                alert('Thank you for your purchase! Redirecting to WhatsApp for payment confirmation and delivery address.');
+            }, 500);
+        }
+    </script>
+</body>
+</html>
